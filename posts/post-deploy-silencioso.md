@@ -1,7 +1,3 @@
-clear
-clear
-clean
-
 Dale, acá tenés el ejercicio resuelto. Podés copiarlo tal cual a tu repo/blog y después sacar las capturas para el Google Docs.
 
 Título: Cuando un despliegue "silencioso" casi nos cuesta un cliente
